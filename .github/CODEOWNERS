@@ -1,0 +1,18 @@
+# CODEOWNERS file for demo-ecommerce
+# See: https://docs.github.com/en/repositories/managing-your-repositorys-settings-and-features/customizing-your-repository/about-code-owners
+
+# All code is owned by Matthew Jamison
+* @MatthewJamisonJS
+
+# Configuration files
+*.toml @MatthewJamisonJS
+*.yaml @MatthewJamisonJS
+*.yml @MatthewJamisonJS
+*.json @MatthewJamisonJS
+
+# Documentation
+*.md @MatthewJamisonJS
+/docs/ @MatthewJamisonJS
+
+# GitHub specific
+.github/ @MatthewJamisonJS

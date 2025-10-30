@@ -1,0 +1,9 @@
+{{- $src := .Src -}}
+{{- $alt := .Alt | default "Image" -}}
+{{- $class := .Class | default "" -}}
+<img
+  src="{{ $src | absURL }}"
+  alt="{{ $alt }}"
+  class="{{ $class }}"
+  loading="lazy"
+  decoding="async">
